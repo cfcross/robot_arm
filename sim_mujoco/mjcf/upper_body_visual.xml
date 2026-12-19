@@ -1,0 +1,445 @@
+<mujoco model="ZHB M0 Visual">
+  <!-- VISUAL ONLY | NOT A VALIDATED ARTICULATED ROBOT | NOT FOR REAL ROBOT CONTROL -->
+  <compiler angle="radian" meshdir="../meshes/visual" inertiafromgeom="false" discardvisual="false" />
+  <statistic center="3.124125 0.02880791823 1.171" extent="1.08" />
+  <visual>
+    <global offwidth="1600" offheight="1000" azimuth="100" elevation="-14" fovy="35" />
+    <quality offsamples="4" />
+    <headlight ambient=".31 .31 .33" diffuse=".45 .45 .45" specular=".16 .16 .16" />
+    <rgba haze=".14 .19 .25 1" />
+  </visual>
+  <asset>
+    <texture name="sky" type="skybox" builtin="gradient" rgb1=".10 .16 .24" rgb2=".29 .36 .44" width="512" height="512" />
+    <mesh name="arm_b_000" file="arm_b_000.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_001" file="arm_b_001.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_002" file="arm_b_002.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_003" file="arm_b_003.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_004" file="arm_b_004.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_005" file="arm_b_005.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_006" file="arm_b_006.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_007" file="arm_b_007.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_008" file="arm_b_008.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_009" file="arm_b_009.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_010" file="arm_b_010.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_011" file="arm_b_011.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_012" file="arm_b_012.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_013" file="arm_b_013.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_014" file="arm_b_014.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_015" file="arm_b_015.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_016" file="arm_b_016.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_017" file="arm_b_017.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_018" file="arm_b_018.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_019" file="arm_b_019.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_020" file="arm_b_020.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_021" file="arm_b_021.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_022" file="arm_b_022.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_023" file="arm_b_023.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_024" file="arm_b_024.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_025" file="arm_b_025.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_026" file="arm_b_026.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_027" file="arm_b_027.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_028" file="arm_b_028.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_029" file="arm_b_029.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_030" file="arm_b_030.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_031" file="arm_b_031.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_032" file="arm_b_032.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_033" file="arm_b_033.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_034" file="arm_b_034.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_035" file="arm_b_035.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_036" file="arm_b_036.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_037" file="arm_b_037.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_038" file="arm_b_038.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_039" file="arm_b_039.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_040" file="arm_b_040.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_041" file="arm_b_041.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_042" file="arm_b_042.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_043" file="arm_b_043.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_044" file="arm_b_044.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_045" file="arm_b_045.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_046" file="arm_b_046.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_047" file="arm_b_047.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_048" file="arm_b_048.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_049" file="arm_b_049.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_050" file="arm_b_050.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_051" file="arm_b_051.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_052" file="arm_b_052.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_053" file="arm_b_053.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_054" file="arm_b_054.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_055" file="arm_b_055.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_056" file="arm_b_056.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_057" file="arm_b_057.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_058" file="arm_b_058.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_059" file="arm_b_059.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_060" file="arm_b_060.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_061" file="arm_b_061.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_062" file="arm_b_062.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_063" file="arm_b_063.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_064" file="arm_b_064.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_065" file="arm_b_065.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_066" file="arm_b_066.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_067" file="arm_b_067.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_068" file="arm_b_068.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_069" file="arm_b_069.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_070" file="arm_b_070.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_071" file="arm_b_071.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_072" file="arm_b_072.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_073" file="arm_b_073.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_074" file="arm_b_074.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_075" file="arm_b_075.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_076" file="arm_b_076.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_077" file="arm_b_077.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_078" file="arm_b_078.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_079" file="arm_b_079.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_080" file="arm_b_080.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_081" file="arm_b_081.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_082" file="arm_b_082.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_083" file="arm_b_083.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_084" file="arm_b_084.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_085" file="arm_b_085.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_086" file="arm_b_086.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_087" file="arm_b_087.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_088" file="arm_b_088.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_089" file="arm_b_089.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_090" file="arm_b_090.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_091" file="arm_b_091.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_092" file="arm_b_092.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_093" file="arm_b_093.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_094" file="arm_b_094.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_095" file="arm_b_095.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_096" file="arm_b_096.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_097" file="arm_b_097.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_098" file="arm_b_098.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_099" file="arm_b_099.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_100" file="arm_b_100.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_101" file="arm_b_101.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_102" file="arm_b_102.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_103" file="arm_b_103.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_104" file="arm_b_104.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_b_105" file="arm_b_105.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_000" file="arm_a_000.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_001" file="arm_a_001.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_002" file="arm_a_002.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_003" file="arm_a_003.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_004" file="arm_a_004.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_005" file="arm_a_005.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_006" file="arm_a_006.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_007" file="arm_a_007.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_008" file="arm_a_008.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_009" file="arm_a_009.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_010" file="arm_a_010.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_011" file="arm_a_011.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_012" file="arm_a_012.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_013" file="arm_a_013.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_014" file="arm_a_014.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_015" file="arm_a_015.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_016" file="arm_a_016.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_017" file="arm_a_017.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_018" file="arm_a_018.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_019" file="arm_a_019.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_020" file="arm_a_020.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_021" file="arm_a_021.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_022" file="arm_a_022.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_023" file="arm_a_023.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_024" file="arm_a_024.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_025" file="arm_a_025.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_026" file="arm_a_026.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_027" file="arm_a_027.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_028" file="arm_a_028.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_029" file="arm_a_029.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_030" file="arm_a_030.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_031" file="arm_a_031.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_032" file="arm_a_032.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_033" file="arm_a_033.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_034" file="arm_a_034.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_035" file="arm_a_035.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_036" file="arm_a_036.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_037" file="arm_a_037.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_038" file="arm_a_038.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_039" file="arm_a_039.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_040" file="arm_a_040.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_041" file="arm_a_041.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_042" file="arm_a_042.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_043" file="arm_a_043.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_044" file="arm_a_044.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_045" file="arm_a_045.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_046" file="arm_a_046.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_047" file="arm_a_047.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_048" file="arm_a_048.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_049" file="arm_a_049.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_050" file="arm_a_050.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_051" file="arm_a_051.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_052" file="arm_a_052.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_053" file="arm_a_053.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_054" file="arm_a_054.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_055" file="arm_a_055.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_056" file="arm_a_056.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_057" file="arm_a_057.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_058" file="arm_a_058.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_059" file="arm_a_059.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_060" file="arm_a_060.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_061" file="arm_a_061.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_062" file="arm_a_062.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_063" file="arm_a_063.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_064" file="arm_a_064.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_065" file="arm_a_065.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_066" file="arm_a_066.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_067" file="arm_a_067.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_068" file="arm_a_068.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_069" file="arm_a_069.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_070" file="arm_a_070.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_071" file="arm_a_071.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_072" file="arm_a_072.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_073" file="arm_a_073.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_074" file="arm_a_074.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_075" file="arm_a_075.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_076" file="arm_a_076.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_077" file="arm_a_077.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_078" file="arm_a_078.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_079" file="arm_a_079.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_080" file="arm_a_080.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_081" file="arm_a_081.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_082" file="arm_a_082.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_083" file="arm_a_083.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_084" file="arm_a_084.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_085" file="arm_a_085.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_086" file="arm_a_086.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_087" file="arm_a_087.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_088" file="arm_a_088.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_089" file="arm_a_089.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_090" file="arm_a_090.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_091" file="arm_a_091.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_092" file="arm_a_092.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_093" file="arm_a_093.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_094" file="arm_a_094.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_095" file="arm_a_095.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_096" file="arm_a_096.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_097" file="arm_a_097.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_098" file="arm_a_098.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_099" file="arm_a_099.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_100" file="arm_a_100.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_101" file="arm_a_101.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_102" file="arm_a_102.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_103" file="arm_a_103.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm_a_104" file="arm_a_104.stl" scale="0.001 0.001 0.001" />
+  </asset>
+  <worldbody>
+    <geom name="reference_floor" type="plane" pos="3.124125 0.02880791823 0.9" size="0 0 .05" rgba=".21 .27 .34 1" group="5" contype="0" conaffinity="0" />
+    <light pos="3.424125 -0.4711920818 2.171" dir="-.3 .5 -1" directional="true" diffuse=".30 .30 .28" specular=".12 .12 .12" />
+    <camera name="overview" pos="3.124125 -1.351192082 1.171" xyaxes="1 0 0 0 0 1" fovy="34" />
+    <body name="arm_a" pos="0 0 0">
+      <geom name="arm_a_000" type="mesh" mesh="arm_a_000" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_001" type="mesh" mesh="arm_a_001" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_002" type="mesh" mesh="arm_a_002" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_003" type="mesh" mesh="arm_a_003" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_004" type="mesh" mesh="arm_a_004" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_005" type="mesh" mesh="arm_a_005" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_006" type="mesh" mesh="arm_a_006" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_007" type="mesh" mesh="arm_a_007" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_008" type="mesh" mesh="arm_a_008" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_009" type="mesh" mesh="arm_a_009" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_010" type="mesh" mesh="arm_a_010" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_011" type="mesh" mesh="arm_a_011" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_012" type="mesh" mesh="arm_a_012" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_013" type="mesh" mesh="arm_a_013" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_014" type="mesh" mesh="arm_a_014" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_015" type="mesh" mesh="arm_a_015" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_016" type="mesh" mesh="arm_a_016" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_017" type="mesh" mesh="arm_a_017" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_018" type="mesh" mesh="arm_a_018" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_019" type="mesh" mesh="arm_a_019" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_020" type="mesh" mesh="arm_a_020" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_021" type="mesh" mesh="arm_a_021" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_022" type="mesh" mesh="arm_a_022" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_023" type="mesh" mesh="arm_a_023" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_024" type="mesh" mesh="arm_a_024" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_025" type="mesh" mesh="arm_a_025" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_026" type="mesh" mesh="arm_a_026" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_027" type="mesh" mesh="arm_a_027" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_028" type="mesh" mesh="arm_a_028" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_029" type="mesh" mesh="arm_a_029" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_030" type="mesh" mesh="arm_a_030" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_031" type="mesh" mesh="arm_a_031" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_032" type="mesh" mesh="arm_a_032" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_033" type="mesh" mesh="arm_a_033" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_034" type="mesh" mesh="arm_a_034" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_035" type="mesh" mesh="arm_a_035" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_036" type="mesh" mesh="arm_a_036" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_037" type="mesh" mesh="arm_a_037" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_038" type="mesh" mesh="arm_a_038" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_039" type="mesh" mesh="arm_a_039" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_040" type="mesh" mesh="arm_a_040" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_041" type="mesh" mesh="arm_a_041" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_042" type="mesh" mesh="arm_a_042" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_043" type="mesh" mesh="arm_a_043" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_044" type="mesh" mesh="arm_a_044" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_045" type="mesh" mesh="arm_a_045" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_046" type="mesh" mesh="arm_a_046" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_047" type="mesh" mesh="arm_a_047" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_048" type="mesh" mesh="arm_a_048" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_049" type="mesh" mesh="arm_a_049" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_050" type="mesh" mesh="arm_a_050" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_051" type="mesh" mesh="arm_a_051" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_052" type="mesh" mesh="arm_a_052" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_053" type="mesh" mesh="arm_a_053" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_054" type="mesh" mesh="arm_a_054" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_055" type="mesh" mesh="arm_a_055" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_056" type="mesh" mesh="arm_a_056" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_057" type="mesh" mesh="arm_a_057" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_058" type="mesh" mesh="arm_a_058" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_059" type="mesh" mesh="arm_a_059" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_060" type="mesh" mesh="arm_a_060" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_061" type="mesh" mesh="arm_a_061" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_062" type="mesh" mesh="arm_a_062" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_063" type="mesh" mesh="arm_a_063" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_064" type="mesh" mesh="arm_a_064" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_065" type="mesh" mesh="arm_a_065" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_066" type="mesh" mesh="arm_a_066" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_067" type="mesh" mesh="arm_a_067" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_068" type="mesh" mesh="arm_a_068" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_069" type="mesh" mesh="arm_a_069" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_070" type="mesh" mesh="arm_a_070" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_071" type="mesh" mesh="arm_a_071" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_072" type="mesh" mesh="arm_a_072" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_073" type="mesh" mesh="arm_a_073" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_074" type="mesh" mesh="arm_a_074" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_075" type="mesh" mesh="arm_a_075" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_076" type="mesh" mesh="arm_a_076" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_077" type="mesh" mesh="arm_a_077" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_078" type="mesh" mesh="arm_a_078" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_079" type="mesh" mesh="arm_a_079" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_080" type="mesh" mesh="arm_a_080" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_081" type="mesh" mesh="arm_a_081" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_082" type="mesh" mesh="arm_a_082" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_083" type="mesh" mesh="arm_a_083" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_084" type="mesh" mesh="arm_a_084" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_085" type="mesh" mesh="arm_a_085" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_086" type="mesh" mesh="arm_a_086" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_087" type="mesh" mesh="arm_a_087" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_088" type="mesh" mesh="arm_a_088" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_089" type="mesh" mesh="arm_a_089" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_090" type="mesh" mesh="arm_a_090" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_091" type="mesh" mesh="arm_a_091" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_092" type="mesh" mesh="arm_a_092" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_093" type="mesh" mesh="arm_a_093" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_094" type="mesh" mesh="arm_a_094" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_095" type="mesh" mesh="arm_a_095" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_096" type="mesh" mesh="arm_a_096" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_097" type="mesh" mesh="arm_a_097" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_098" type="mesh" mesh="arm_a_098" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_099" type="mesh" mesh="arm_a_099" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_100" type="mesh" mesh="arm_a_100" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_101" type="mesh" mesh="arm_a_101" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_102" type="mesh" mesh="arm_a_102" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_103" type="mesh" mesh="arm_a_103" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_a_104" type="mesh" mesh="arm_a_104" rgba="1 1 1 1" contype="0" conaffinity="0" />
+    </body>
+    <body name="arm_b" pos="0 0 0">
+      <geom name="arm_b_000" type="mesh" mesh="arm_b_000" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_001" type="mesh" mesh="arm_b_001" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_002" type="mesh" mesh="arm_b_002" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_003" type="mesh" mesh="arm_b_003" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_004" type="mesh" mesh="arm_b_004" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_005" type="mesh" mesh="arm_b_005" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_006" type="mesh" mesh="arm_b_006" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_007" type="mesh" mesh="arm_b_007" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_008" type="mesh" mesh="arm_b_008" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_009" type="mesh" mesh="arm_b_009" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_010" type="mesh" mesh="arm_b_010" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_011" type="mesh" mesh="arm_b_011" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_012" type="mesh" mesh="arm_b_012" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_013" type="mesh" mesh="arm_b_013" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_014" type="mesh" mesh="arm_b_014" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_015" type="mesh" mesh="arm_b_015" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_016" type="mesh" mesh="arm_b_016" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_017" type="mesh" mesh="arm_b_017" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_018" type="mesh" mesh="arm_b_018" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_019" type="mesh" mesh="arm_b_019" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_020" type="mesh" mesh="arm_b_020" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_021" type="mesh" mesh="arm_b_021" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_022" type="mesh" mesh="arm_b_022" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_023" type="mesh" mesh="arm_b_023" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_024" type="mesh" mesh="arm_b_024" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_025" type="mesh" mesh="arm_b_025" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_026" type="mesh" mesh="arm_b_026" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_027" type="mesh" mesh="arm_b_027" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_028" type="mesh" mesh="arm_b_028" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_029" type="mesh" mesh="arm_b_029" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_030" type="mesh" mesh="arm_b_030" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_031" type="mesh" mesh="arm_b_031" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_032" type="mesh" mesh="arm_b_032" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_033" type="mesh" mesh="arm_b_033" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_034" type="mesh" mesh="arm_b_034" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_035" type="mesh" mesh="arm_b_035" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_036" type="mesh" mesh="arm_b_036" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_037" type="mesh" mesh="arm_b_037" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_038" type="mesh" mesh="arm_b_038" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_039" type="mesh" mesh="arm_b_039" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_040" type="mesh" mesh="arm_b_040" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_041" type="mesh" mesh="arm_b_041" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_042" type="mesh" mesh="arm_b_042" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_043" type="mesh" mesh="arm_b_043" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_044" type="mesh" mesh="arm_b_044" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_045" type="mesh" mesh="arm_b_045" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_046" type="mesh" mesh="arm_b_046" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_047" type="mesh" mesh="arm_b_047" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_048" type="mesh" mesh="arm_b_048" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_049" type="mesh" mesh="arm_b_049" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_050" type="mesh" mesh="arm_b_050" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_051" type="mesh" mesh="arm_b_051" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_052" type="mesh" mesh="arm_b_052" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_053" type="mesh" mesh="arm_b_053" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_054" type="mesh" mesh="arm_b_054" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_055" type="mesh" mesh="arm_b_055" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_056" type="mesh" mesh="arm_b_056" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_057" type="mesh" mesh="arm_b_057" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_058" type="mesh" mesh="arm_b_058" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_059" type="mesh" mesh="arm_b_059" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_060" type="mesh" mesh="arm_b_060" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_061" type="mesh" mesh="arm_b_061" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_062" type="mesh" mesh="arm_b_062" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_063" type="mesh" mesh="arm_b_063" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_064" type="mesh" mesh="arm_b_064" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_065" type="mesh" mesh="arm_b_065" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_066" type="mesh" mesh="arm_b_066" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_067" type="mesh" mesh="arm_b_067" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_068" type="mesh" mesh="arm_b_068" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_069" type="mesh" mesh="arm_b_069" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_070" type="mesh" mesh="arm_b_070" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_071" type="mesh" mesh="arm_b_071" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_072" type="mesh" mesh="arm_b_072" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_073" type="mesh" mesh="arm_b_073" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_074" type="mesh" mesh="arm_b_074" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_075" type="mesh" mesh="arm_b_075" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_076" type="mesh" mesh="arm_b_076" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_077" type="mesh" mesh="arm_b_077" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_078" type="mesh" mesh="arm_b_078" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_079" type="mesh" mesh="arm_b_079" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_080" type="mesh" mesh="arm_b_080" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_081" type="mesh" mesh="arm_b_081" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_082" type="mesh" mesh="arm_b_082" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_083" type="mesh" mesh="arm_b_083" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_084" type="mesh" mesh="arm_b_084" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_085" type="mesh" mesh="arm_b_085" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_086" type="mesh" mesh="arm_b_086" rgba="0.4392157 0.56078434 0.63529415 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_087" type="mesh" mesh="arm_b_087" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_088" type="mesh" mesh="arm_b_088" rgba="0.67843139 0.67843139 0.67843139 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_089" type="mesh" mesh="arm_b_089" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_090" type="mesh" mesh="arm_b_090" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_091" type="mesh" mesh="arm_b_091" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_092" type="mesh" mesh="arm_b_092" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_093" type="mesh" mesh="arm_b_093" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_094" type="mesh" mesh="arm_b_094" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_095" type="mesh" mesh="arm_b_095" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_096" type="mesh" mesh="arm_b_096" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_097" type="mesh" mesh="arm_b_097" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_098" type="mesh" mesh="arm_b_098" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_099" type="mesh" mesh="arm_b_099" rgba="0.62745101 0.62745101 0.64313727 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_100" type="mesh" mesh="arm_b_100" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_101" type="mesh" mesh="arm_b_101" rgba="0.15686275 0.15686275 0.15686275 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_102" type="mesh" mesh="arm_b_102" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_103" type="mesh" mesh="arm_b_103" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_104" type="mesh" mesh="arm_b_104" rgba="1 1 1 1" contype="0" conaffinity="0" />
+      <geom name="arm_b_105" type="mesh" mesh="arm_b_105" rgba="1 1 1 1" contype="0" conaffinity="0" />
+    </body>
+  </worldbody>
+</mujoco>

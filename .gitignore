@@ -1,0 +1,17 @@
+# Local conversation history and handoff archives
+/AGENTS.md
+/新窗口接续.md
+/项目记忆/
+/智臂_交接存档_*.zip
+/智臂_跨窗口上下文_*.md
+
+# Local tools, generated inspection traces and private settings
+*.inspect.ndjson
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.whl
+.~lock.*
+~$*

@@ -1,0 +1,6 @@
+# Keep exact bytes for input checksums and model assets.
+*.step -text -diff
+*.stl binary
+*.zip binary
+*.xlsx binary
+*.png binary
